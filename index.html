@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<title>Shubh & Sohniye — New Year City 🎮🌃</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="loading" id="loading">
+  <h2>Loading City...</h2>
+  <div class="bar"><div class="bar-fill"></div></div>
+</div>
+
+<div class="hud">
+  <div class="hud-box">❤ <span id="hudHearts">0</span>/5</div>
+  <div class="hud-box">⭐ <span id="hudCoins">0</span></div>
+  <div class="hud-box" id="carHud" style="display:none;">🚗 Driving</div>
+</div>
+
+<div class="objective" id="objective">🎯 Sohniye ko dhoondo — city mein kahin hai!</div>
+
+<div class="dialogue-popup" id="dialoguePopup">
+  <div class="name" id="dialogueName"></div>
+  <div class="text" id="dialogueText"></div>
+</div>
+
+<div class="joystick" id="joystick">
+  <div class="joystick-knob" id="joystickKnob"></div>
+</div>
+
+<button class="action-btn" id="actionBtn">Interact</button>
+
+<div class="controls-hint">WASD / Arrow keys — chalo | Mouse drag — camera | E — car mein baitho</div>
+
+<div class="win-screen" id="winScreen">
+  <div class="win-heart">💑</div>
+  <div class="win-title">Happy New Year 2027!</div>
+  <p class="win-sub">
+    Shubh ne Sohniye ko dhoondh liya! 🎉<br><br>
+    YouTube ki live chat se shuru hui ye kahani<br>
+    aaj 2027 tak pahunch gayi. ❤️<br><br>
+    <b>Shubh & Sohniye — forever. 💙</b>
+  </p>
+  <button class="restart-btn" id="restartBtn">🔄 Play Again</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/world.js"></script>
+<script src="js/player.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/car.js"></script>
+<script src="js/collectibles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
